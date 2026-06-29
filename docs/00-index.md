@@ -15,6 +15,7 @@
 ## 研究笔记
 
 - [开源算法与论文检索：微小视频自动合成 Vlog](research-notes/2026-06-29-open-source-video-vlog-algorithms.md)
+- [VlogGen 相关数据集调研](research-notes/2026-06-29-datasets-for-vloggen.md)
 
 ## 实验设计
 

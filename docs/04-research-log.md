@@ -6,6 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 2026-06-29 | 项目初始化 | Looki L1 风格 vlog 合成 | 需要先拆解能力，而不是直接写大系统 | 建立能力清单和 MVP 范围 |
 | 2026-06-29 | 开源检索 | 微小视频自动合成 vlog 的相关算法与论文 | 没有完整开源方案，建议组合视频摘要/高光、长视频理解、镜头切分、质量评分、agent 编排和 FFmpeg 渲染 | 参考 `docs/research-notes/2026-06-29-open-source-video-vlog-algorithms.md` 拆分 MVP 实验 |
+| 2026-06-29 | 数据集调研 | VlogGen 可用公开数据集和自有 seed set 策略 | MVP 应以自有微小视频为主，公开数据集用于摘要/高光/质量/检索模块验证；不建议第一阶段下载巨型预训练数据集 | 参考 `docs/research-notes/2026-06-29-datasets-for-vloggen.md` 建立 `dataset-v0.1-private-seed` |
 
 ## 待研究方向
 
