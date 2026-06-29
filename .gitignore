@@ -1,0 +1,23 @@
+# Large local assets
+data/raw/
+data/processed/
+models/
+runs/
+exports/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/

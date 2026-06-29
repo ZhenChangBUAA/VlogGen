@@ -1,0 +1,28 @@
+name: Decision
+description: Record a technical or product decision before it becomes hard to undo.
+title: "[Decision] "
+labels: ["decision"]
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: Background
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: What choices are available?
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision
+      description: What did we choose?
+    validations:
+      required: true
+  - type: textarea
+    id: consequences
+    attributes:
+      label: Consequences
+      description: Tradeoffs, risks, and follow-up work.

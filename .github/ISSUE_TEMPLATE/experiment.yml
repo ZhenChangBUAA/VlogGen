@@ -1,0 +1,39 @@
+name: Experiment
+description: Plan and review a reproducible experiment.
+title: "[Experiment] "
+labels: ["experiment"]
+body:
+  - type: input
+    id: experiment_id
+    attributes:
+      label: Experiment ID
+      placeholder: EXP-YYYYMMDD-short-name
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: What do we expect to learn?
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data
+      description: What input videos or datasets are used?
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: Model, algorithm, parameters, and pipeline.
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics
+      description: Automatic and human evaluation criteria.
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Fill this after running the experiment.
