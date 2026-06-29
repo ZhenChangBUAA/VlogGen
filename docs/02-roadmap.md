@@ -14,9 +14,9 @@
 
 目标：做出第一条可运行的端到端流水线。
 
-- [ ] 视频切帧和基础元数据提取。
-- [ ] 画质评分：清晰度、曝光、抖动、重复度。
-- [ ] VLM/ASR/OCR 内容理解。
+- [ ] 视频切帧和基础元数据提取。参考 [EXP-20260629-structured-video-understanding](experiments/EXP-20260629-structured-video-understanding.md)。
+- [ ] 画质评分：清晰度、曝光、抖动、重复度。参考 [EXP-20260629-structured-video-understanding](experiments/EXP-20260629-structured-video-understanding.md)。
+- [ ] VLM/ASR/OCR 内容理解。参考 [EXP-20260629-structured-video-understanding](experiments/EXP-20260629-structured-video-understanding.md)。
 - [ ] 片段筛选和排序。
 - [ ] FFmpeg 合成输出。
 - [ ] 生成镜头清单和解释报告。

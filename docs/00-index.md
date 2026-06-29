@@ -16,6 +16,10 @@
 
 - [开源算法与论文检索：微小视频自动合成 Vlog](research-notes/2026-06-29-open-source-video-vlog-algorithms.md)
 
+## 实验设计
+
+- [EXP-20260629-structured-video-understanding：视频素材结构化理解](experiments/EXP-20260629-structured-video-understanding.md)
+
 ## 模板
 
 - [讨论记录模板](templates/discussion-note.md)
