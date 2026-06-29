@@ -12,6 +12,10 @@
 - [实验日志](06-experiment-log.md)
 - [数据与资产规范](07-data-and-assets.md)
 
+## 研究笔记
+
+- [开源算法与论文检索：微小视频自动合成 Vlog](research-notes/2026-06-29-open-source-video-vlog-algorithms.md)
+
 ## 模板
 
 - [讨论记录模板](templates/discussion-note.md)
